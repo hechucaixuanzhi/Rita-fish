@@ -1,0 +1,22 @@
+# Runtime files and local credentials
+.env*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.sqlite*
+*.db*
+*.log
+*.jsonl*
+*.zstd
+*.zip
+*.tgz
+node_modules/
+.venv/
+__pycache__/
+profiles/
+private/
+sessions/
+secrets/
+.DS_Store
+Thumbs.db
